@@ -1,0 +1,14 @@
+# 二进制可执行文件
+cc-switch.exe
+
+# 配置文件
+portable.ini
+
+# 系统文件
+.claude/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
